@@ -1,4 +1,4 @@
-# LinuxSERVERS-Pivoting
+# DuobleInternalNetworkPivoting
 
 Multi-stage penetration test report and walkthrough covering web exploitation, local privilege escalation, double network pivoting with `Ligolo-ng`, and Active Directory compromise (`GROUPP.local`).
 
